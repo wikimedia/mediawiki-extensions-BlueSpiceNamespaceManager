@@ -5,7 +5,7 @@
 			"John Reid"
 		]
 	},
-	"bs-namespacemanager-desc": "Admeenistration interface fer eikin, eeditin n delytin namespaces",
+	"bs-namespacemanager-desc": "Administration interface fur eikin, editin an deletin namespaces",
 	"bs-namespacemanager-wrong-name": "The namespace haes onvalit chairacters.",
 	"bs-namespacemanager-ns-length": "The namespace maun hae ae mineemum length o twa chairacters.",
 	"bs-namespacemanager-label-namespaces": "Namespace",
